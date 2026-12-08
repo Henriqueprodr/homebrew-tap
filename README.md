@@ -10,5 +10,6 @@ brew install --cask henriqueprodr/tap/<app>
 | App | Install |
 |---|---|
 | [OpenDerive](https://github.com/Henriqueprodr/OpenDerive) — handwritten maths notes that check your working | `brew install --cask henriqueprodr/tap/openderive` |
+| [Iris](https://github.com/Henriqueprodr/iris-assistant) — screen-aware voice companion that points, draws and can use your Mac (Apple silicon) | `brew install --cask henriqueprodr/tap/iris-assistant` |
 
 Apps are ad-hoc signed, not notarized; each cask removes the quarantine flag after installing so they open normally.
