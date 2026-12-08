@@ -3,6 +3,7 @@
 Casks for my open-source macOS apps.
 
 ```sh
+brew trust henriqueprodr/tap        # Homebrew asks you to trust third-party taps once
 brew install --cask henriqueprodr/tap/<app>
 ```
 

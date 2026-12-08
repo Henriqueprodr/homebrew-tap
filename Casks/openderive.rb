@@ -12,13 +12,13 @@ cask "openderive" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :big_sur"
+  depends_on :macos
 
   app "OpenDerive.app"
 
   # Ad-hoc signed, not notarized: strip quarantine so it opens without the Gatekeeper prompt.
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/OpenDerive.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/OpenDerive.app"]
   end
 
   zap trash: [
