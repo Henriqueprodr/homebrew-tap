@@ -1,6 +1,6 @@
 cask "openderive" do
-  version "0.1.0"
-  sha256 "459ab2b77142b6f0c83bbdc0ee44c42f8a42f5304c68b17233e36e8721bb3f99"
+  version "0.1.1"
+  sha256 "d3686a241165463cf2c5ad3338bcdfc4686e7a3794131007042a4c404501724f"
 
   url "https://github.com/Henriqueprodr/OpenDerive/releases/download/v#{version}/OpenDerive-#{version}.zip"
   name "OpenDerive"
