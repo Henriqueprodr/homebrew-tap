@@ -1,6 +1,6 @@
 cask "iris-assistant" do
-  version "0.1.0"
-  sha256 "44822b260e102717d1df4818de3bcb2c87ab039a79b3f1c5fbdbd7ed32dd49ea"
+  version "0.1.1"
+  sha256 "72956ffde104669bd7d6ac9c43d5aa6fb62e242f4baa0cfa3bab878a6a6289b5"
 
   url "https://github.com/Henriqueprodr/iris-assistant/releases/download/v#{version}/Iris-#{version}.zip"
   name "Iris"
